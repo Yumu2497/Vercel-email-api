@@ -1,0 +1,24 @@
+{
+  "name": "vercel-email-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yumu2497/Vercel-email-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Yumu2497/Vercel-email-api/issues"
+  },
+  "homepage": "https://github.com/Yumu2497/Vercel-email-api#readme",
+  "dependencies": {
+    "nodemailer": "^8.0.6"
+  }
+}
